@@ -1,8 +1,14 @@
 # 🚨 Cybersecurity Incident Report: NIST SP 800-61 Blueprint
 
-* **Incident Tracking ID:** INC-2026-07DDoS
-* **Target System:** Primary Corporate Web Server (Travel Package E-Commerce Platform)
-* **Severity Level:** High (Total Denial of Service)
+## 📊 Incident Metadata
+```yaml
+Incident ID:      INC-2026-0519-01
+Severity Level:   P1 - Critical (Total Outage)
+Handler/Lead:     Security Analyst
+Date/Time Local:  2026-05-19 14:22 UTC
+Impacted Assets:  Prod-Web-Srv01 (Internal Sales & External E-Commerce)
+Classification:   Denial of Service (DoS) / Resource Exhaustion
+```
 
 ---
 
